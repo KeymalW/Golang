@@ -1,9 +1,22 @@
-package main //untuk mendeklarasikan paket utama (main) yang akan dijalankan
 
-import "fmt" //untuk mengimpor paket fmt yang dari Golang
+package main // Mendeklarasikan paket utama
 
-func main() { //fungsi utama yang akan dijalankan saat program dijalankan
-	fmt.Println("Hello, World!") //untuk mencetak teks "Hello, World!" ke layar
+import "fmt" // Mengimpor paket fmt untuk menampilkan output
+
+// Variable Global BAB IV
+var versi string = "1.0.0"
+
+func main() {
+	// ==================================
+	// STRUKTUR DASAR BAB II
+	// ==================================
+
+	// Fungsi utama yang dijalankan pertama kali
+	fmt.Println("Hello, World!")
+
+	// ==================================
+	// TIPE DATA DASAR BAB III
+	// ==================================
 
 	// 1. Tipe Data Integer
 	var usia int = 18
@@ -17,7 +30,7 @@ func main() { //fungsi utama yang akan dijalankan saat program dijalankan
 	var nama string = "Keymal"
 	fmt.Println("Nama:", nama)
 
-	// String multi-baris
+	// String Multi-baris
 	pesan := `Halo,
 Perkenalkan nama Saya Keymal, Saya asli Kalijati.`
 	fmt.Println(pesan)
@@ -26,7 +39,7 @@ Perkenalkan nama Saya Keymal, Saya asli Kalijati.`
 	var aktif bool = true
 	fmt.Println("Aktif:", aktif)
 
-	// 5. Deklarasi tanpa tipe data
+	// 5. Deklarasi tanpa tipe data (Type Inference)
 	namaBelajar := "Belajar Golang Dasar"
 	umur := 20
 	lulus := true
@@ -45,4 +58,44 @@ Perkenalkan nama Saya Keymal, Saya asli Kalijati.`
 
 	fmt.Println("Nilai X:", x)
 	fmt.Println("Nilai Y:", y)
+
+	// ==================================
+	// VARIABLE BAB IV
+	// ==================================
+
+	// 1. Deklarasi menggunakan var
+	var alamat string = "Kalijati"
+	fmt.Println("Alamat:", alamat)
+
+	// 2. Deklarasi tanpa memberikan tipe data
+	var sekolah = "SMKN 2 Subang"
+	fmt.Println("Sekolah:", sekolah)
+
+	// 3. Short Variable Declaration
+	hobi := "Programming"
+	fmt.Println("Hobi:", hobi)
+
+	// 4. Multiple Variable Declaration
+	var a, b, c int = 10, 20, 30
+
+	fmt.Println("Nilai A:", a)
+	fmt.Println("Nilai B:", b)
+	fmt.Println("Nilai C:", c)
+
+	// Multiple Short Declaration
+	negara, provinsi, kota := "Indonesia", "Jawa Barat", "Subang"
+
+	fmt.Println("Negara:", negara)
+	fmt.Println("Provinsi:", provinsi)
+	fmt.Println("Kota:", kota)
+
+	// 5. Mengubah Nilai Variable (Reassignment)
+	var nilai int = 80
+	fmt.Println("Nilai awal:", nilai)
+
+	nilai = 95
+	fmt.Println("Nilai setelah diubah:", nilai)
+
+	// 6. Menggunakan Variable Global
+	fmt.Println("Versi aplikasi:", versi)
 }
